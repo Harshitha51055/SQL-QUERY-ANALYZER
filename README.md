@@ -6,7 +6,7 @@ SQL ANALYZER is a Java Swing based DBMS visualization project that allows users 
 
 The project is designed as an educational SQL execution and visualization tool for understanding how DBMS systems process queries internally.
 
-The application supports:
+The application supports :
 
 - SQL query execution
 - SELECT, INSERT, UPDATE, DELETE operations
